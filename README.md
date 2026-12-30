@@ -33,4 +33,4 @@ An interactive Sales Dashboard developed using **Microsoft Excel and Power BI** 
 The dashboard helps identify sales trends, profitable product categories, high-performing regions, and opportunities for business growth.
 
 ## 👨‍💻 Author
-**Sahil Pate**
+**nayan akolkar**
